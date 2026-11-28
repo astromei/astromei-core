@@ -1,6 +1,9 @@
 {
-  "name": "astromei-core",
+  "name": "@astromei/core",
   "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Offline Rokuyo (六曜) calculation core by Astromei: daily lookup, monthly calendars and date search.",
   "type": "module",
   "main": "./dist/index.js",

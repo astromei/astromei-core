@@ -12,30 +12,19 @@ Astromei（アストロメイ）の六曜計算コアです。日付の六曜・
 
 ## Installation
 
-**npm registry publication is pending.** Use the GitHub source now:
-
 ```sh
-git clone https://github.com/astromei/astromei-core.git
-cd astromei-core
-npm ci
-npm test
-```
-
-After the npm release:
-
-```sh
-npm install astromei-core
+npm install @astromei/core
 ```
 
 ```js
-import { getRokuyo, getRokuyoMonth, findRokuyoDates } from 'astromei-core';
+import { getRokuyo, getRokuyoMonth, findRokuyoDates } from '@astromei/core';
 
 getRokuyo('2026-10-11'); // 先負, lunar month 9 / day 1
 getRokuyoMonth(2026, 11);
 findRokuyoDates('2026-11-01', '2026-11-30', '大安');
 ```
 
-From a source checkout, import from `./dist/index.js` instead.
+To build from source, clone the [GitHub repository](https://github.com/astromei/astromei-core), run `npm ci` and `npm run build`, then import from `./dist/index.js`.
 
 ## API
 
